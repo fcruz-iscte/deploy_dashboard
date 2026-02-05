@@ -1,6 +1,7 @@
 import streamlit as st
 import pandas as pd
 
+
 # --------------------------------------------------
 # Configuração da página
 # --------------------------------------------------
